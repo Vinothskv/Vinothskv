@@ -10,7 +10,7 @@
 
 - 👯 I’m looking to collaborate on **Web Development Projects**
 
-- 👨‍💻 All of my projects are available at [https://vinothskv.github.io/portfolio/](https://vinothskv.github.io/portfolio/)
+- 👨‍💻 All of my projects are available at https://portfolio-vinoth.vercel.app/
 
 - 💬 Ask me about **MongoDB,Express Js,React Js ,Node Js**
 
